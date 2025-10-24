@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Layout Application</string>
+    <string name="user_name">Имя пользователя</string>
+    <string name="location">Местоположение</string>
+    <string name="info">Информация</string>
+    <string name="add_friend">Добавить в друзья</string>
+    <string name="friends_count">2\nдруга</string>
+    <string name="followers_count">0\nподписчиков</string>
+    <string name="following_count">5\nподписок</string>
+    <string name="photos">Фото</string>
+    <string name="videos">Видео</string>
+    <string name="stories">Истории</string>
+    <string name="music">Музыка</string>
+    <string name="posts">Посты</string>
+</resources>
